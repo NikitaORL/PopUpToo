@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PopUpToo.MainPage"
+             Title="Testi App">
+
+    <VerticalStackLayout Padding="30" Spacing="20">
+
+        <!-- Текст приветствия -->
+        <Label
+            x:Name="TervitusLbl"
+            Text="Tere!"
+            FontSize="24"
+            HorizontalOptions="Center"/>
+
+        <!-- Кнопки для тестов -->
+        <Button
+            Text="Lihtne test"
+            Clicked="LihtneTest"/>
+
+        <Button
+            Text="Raske test"
+            Clicked="RaskeTest"/>
+
+
+        <Button
+            Text="Minu test"
+            Clicked="MinuTest"/>
+
+    </VerticalStackLayout>
+</ContentPage>
